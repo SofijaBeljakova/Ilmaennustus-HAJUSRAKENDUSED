@@ -34,5 +34,4 @@ Kuupäev ja väärtused on näitlikud, päris väljund sõltub hetkeilmast ning 
 2026-12-12T17:00:00Z -1.4C
 2026-12-12T18:00:00Z -1.7C
 ...
-```
-# Ilmaennustus-HAJUSRAKENDUSED
+
